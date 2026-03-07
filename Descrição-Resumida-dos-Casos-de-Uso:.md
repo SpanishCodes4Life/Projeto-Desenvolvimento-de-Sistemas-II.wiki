@@ -16,3 +16,9 @@
 ### Atores: Enfermeiro e Paciente.
 
 #### Resumo: O Enfermeiro inicia o processo de triagem no sistema. O sistema informa qual é o próximo paciente a ser chamado. Após chamar o paciente, o Enfermeiro realiza um atendimento inicial, avaliando os sintomas e o estado geral de saúde. Em seguida, o Enfermeiro classifica o nível de risco do paciente e registra os sintomas e informações da avaliação no sistema. Após inserir os dados, o Enfermeiro finaliza a triagem selecionando a opção “Finalizar”, e o sistema salva as informações registradas e encerra o processo de triagem.
+
+## Caso de Uso: Consulta
+
+### Atores: Médico e Paciente.
+
+#### Resumo: O Médico inicia a consulta no sistema. O sistema informa qual paciente deve ser atendido, considerando a prioridade da fila, baseada no nível de risco, idade e sintomas. O Médico chama o paciente para a sala e realiza uma avaliação dos sintomas e do estado de saúde. Com base na análise, o Médico pode prescrever medicamentos ou, em casos mais graves, encaminhar o paciente para exames em outro hospital para uma avaliação mais detalhada. Em seguida, o Médico registra no sistema as informações da prescrição ou encaminhamento. O sistema valida e confirma os dados registrados, e o Médico finaliza a consulta.
