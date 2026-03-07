@@ -23,7 +23,7 @@
 
 #### Resumo: O Médico inicia a consulta no sistema. O sistema informa qual paciente deve ser atendido, considerando a prioridade da fila, baseada no nível de risco, idade e sintomas. O Médico chama o paciente para a sala e realiza uma avaliação dos sintomas e do estado de saúde. Com base na análise, o Médico pode prescrever medicamentos ou, em casos mais graves, encaminhar o paciente para exames em outro hospital para uma avaliação mais detalhada. Em seguida, o Médico registra no sistema as informações da prescrição ou encaminhamento. O sistema valida e confirma os dados registrados, e o Médico finaliza a consulta.
 
-## Caso de Uso: Login no Sistema
+## Caso de Uso: Login no Sistema (UC5)
 
 ### Atores: Usuário do Sistema (Administrador, Recepcionista, Enfermeiro ou Médico).
 
