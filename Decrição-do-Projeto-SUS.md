@@ -12,4 +12,9 @@
 
 ## Identifique os clientes, usuários e demais envolvidos/impactados com o produto.
 
+#### Usuários: Recepcionista, Administrador do Sistema.
+#### Envolvidos: Médicos e Enfermeiros.
+
+##Identifique os principais critérios de qualidade para o produto.
+
 #### Rapidez, facilidade de uso, segurança dos dados, confiabilidade e mais eficiência no atendimento dos pacientes.
