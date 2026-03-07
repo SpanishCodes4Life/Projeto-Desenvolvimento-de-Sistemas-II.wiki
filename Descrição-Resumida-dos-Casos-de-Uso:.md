@@ -17,7 +17,7 @@
 
 #### Resumo: O Enfermeiro inicia o processo de triagem no sistema. O sistema informa qual é o próximo paciente a ser chamado. Após chamar o paciente, o Enfermeiro realiza um atendimento inicial, avaliando os sintomas e o estado geral de saúde. Em seguida, o Enfermeiro classifica o nível de risco do paciente e registra os sintomas e informações da avaliação no sistema. Após inserir os dados, o Enfermeiro finaliza a triagem selecionando a opção “Finalizar”, e o sistema salva as informações registradas e encerra o processo de triagem.
 
-## Caso de Uso: Consulta
+## Caso de Uso: Consulta (UC4)
 
 ### Atores: Médico e Paciente.
 
