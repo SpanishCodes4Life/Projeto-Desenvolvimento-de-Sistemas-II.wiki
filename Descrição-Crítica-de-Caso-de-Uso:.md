@@ -22,7 +22,7 @@
 | | 6. Sistema exibe na tela uma mensagem de confirmação de que o Paciente foi devidamente cadastrado. |
 ---
 
-# Fluxo Alternativo1 - Paciente ja Existe no Sistema.
+# Fluxo Alternativo1 - Paciente já Existe no Sistema.
 | **Ações da Recepção** | **Ações do Sistema** |
 |---------------|-------------|
 | 1. Recepcionista insere dados de um Paciente já existente no Sistema. | |
@@ -33,19 +33,23 @@
 | | 6. Sistema não salva nenhum dados dos recém-inseridos, cancela o processo atual, e aguarda a próxima tarefa.
 ---
 
-# Fluxo Alternativo2 - Inserção de categoria não cadastrada
-| **Ações do Gerente** | **Ações do Sistema** |
+# Fluxo Alternativo2 - Documento não Encontrado/Inexistente no Sistema.
+| **Ações da Recepção** | **Ações do Sistema** |
 |---------------|-------------|
-| 1. Gerente informa uma categoria não cadastrada no formulário de cadastro de produto | |
-| | 2. Sistema valida dados e identifica que categoria inserida pelo gerente não existe no sistema |
-| | 3. Sistema exibe na tela a mensagem de que a categoria não está cadastrada no sistema. Exibe dois botões: "Criar nova categoria" e "Trocar de categoria" |
-| 4. Gerente escolhe uma das opções: a) Escolhe Criar nova categoria →  informa nome de nova categoria ; b) Escolhe Trocar de categoria -> escolhe uma das categorias já cadastradas | |
-| 5. O sistema valida e salva dados. | |
+| 1. Recepcionista seleciona a opção "Cadastro de Paciente" | |
+| | 2. **inclui caso de uso - UC005 - "Login no Sistema"** para garantir autenticação da Recepcionista. |
+| | 3.  Sistema exibe na tela um formulário de Informações de Identificação do Paciente atendido (RG, CPF ou Cartão SUS) |
+| 4. Recepcionista preenche os dados requeridos, e logo em seguida confirma. | |
+| | 5. O Sistema valida e identifica que os dados de Identificação não existem no Banco de Dados | |
+| | 6. O Sistema exibe uma Tela de erro "Dados Inválidos, insira Novamente "
+| 7. Recepcionista Insere novamente os dados necessários do Paciente.
+| | 8. O Sistema valida novamente, e em seguida informa o mesmo erro "Dados Inválidos, insira Novamente"
+| 9. Recepcionista informa ao Paciente acerca da Situação e pede para que o documento esteja Regularizado.
 ---
 
 # Fluxo de Exceção - Falha de conexão
-| **Ações do Gerente** | **Ações do Sistema** |
+| **Ações da Recepção** | **Ações do Sistema** |
 |---------------|-------------|
-| | 1. Sistema encontra erro de conexão ao banco de dados |
+| | 1. Sistema encontra erro de conexão ao banco de dados. |
 | | 2. Sistema exibe na tela a mensagem "Erro ao salvar dados. Verifique sua conexão com o servidor e tente novamente." |
 | | 3. Sistema encerra processo sem salvar. |
