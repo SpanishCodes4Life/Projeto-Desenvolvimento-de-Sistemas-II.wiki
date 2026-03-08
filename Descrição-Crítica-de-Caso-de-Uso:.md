@@ -1,37 +1,36 @@
-# Especificação de Caso de Uso - UC003 - Registrar Novos Produtos
+# Descrição Crítica de Caso de Uso - UC2 - Cadastro de Paciente
 
 ## Código / Nome do Caso de Uso
-| Código / Nome do Caso de Uso | UC003 - Registrar Novos Produtos|
+| Código / Nome do Caso de Uso | UC002 - Cadastro de Paciente|
 |-----------------------------|--------------------------------|
-| **Ator**          | Gerente |
-| **Descrição**     | Neste caso de uso, o gerente registra novos produtos no sistema. Ele informa os dados do novo produto a ser cadastrado (nome, estoque, preço de custo, preço de venda) e o sistema armazena esses dados e deixa o produto disponível no sistema. |
-| **Pré-condições** | Gerente precisa estar logado (*inclui UC006 - "Logar no Sistema"*), sistema precisa estar conectado ao banco de dados. |
-| **Pós-condições** | Produto cadastrado e disponível no sistema |
-| **Pontos de inclusão** | O passo 2 do fluxo principal inclui a execução do caso de uso (UC006 - "Logar no sistema"). |
+| **Ator**          | Recepcionista |
+| **Descrição**     | A Recepcionista atende o Paciente e inicia seu cadastro no sistema para que ele possa receber atendimento. O sistema solicita as informações necessárias para o registro. A Recepcionista preenche os dados do paciente, como RG, CPF e cartão do SUS. Em seguida, o sistema valida as informações e confirma o cadastro. Após a confirmação, a Recepcionista informa ao Paciente que o cadastro foi realizado e orienta que ele aguarde para ser chamado para a triagem. |
+| **Pré-condições** | A Recepcionista precisa estar logada (*inclui UC005 - "Login no Sistema"*), sistema precisa estar conectado ao banco de dados. |
+| **Pós-condições** | Paciente cadastro com sucesso no Sistema. |
+| **Pontos de inclusão** | O passo 2 do fluxo principal inclui a execução do caso de uso (UC005 - "Login no sistema"). |
 | **Pontos de extensão** | - |
 ---
 
 # Fluxo principal
-| **Ações do Gerente** | **Ações do Sistema** |
+| **Ações da Recepção** | **Ações do Sistema** |
 |---------------|-------------|
-| 1. Gerente clica na funcionalidade "Registrar Novo Produto" no menu | |
-| | 2. **inclui caso de uso - UC006 - "Logar no sistema"** para garantir autenticação do gerente |
-| | 3. Sistema exibe na tela um formulário de cadastro de produto |
-| 4. Gerente preenche todas as informações referentes ao novo produto a ser cadastrado. |  |
-| | 5. Sistema valida dados e salva produto no banco de dados. |
-| | 6. Sistema exibe na tela uma mensagem de confirmação de que o produto foi devidamente cadastrado. |
+| 1. Recepcionista seleciona a opção "Cadastro de Paciente" | |
+| | 2. **inclui caso de uso - UC005 - "Login no Sistema"** para garantir autenticação da Recepcionista |
+| | 3. Sistema exibe na tela um formulário de Informações de Identificação do Paciente atendido (RG, CPF ou Cartão SUS) |
+| 4. Recepcionista preenche os dados requeridos, e logo em seguida confirma. |  |
+| | 5. Sistema valida dados e salva as informações no Banco de Dados. |
+| | 6. Sistema exibe na tela uma mensagem de confirmação de que o Paciente foi devidamente cadastrado. |
 ---
 
-# Fluxo Alternativo1 - Produto já existe no sistema
-| **Ações do Gerente** | **Ações do Sistema** |
+# Fluxo Alternativo1 - Paciente ja Existe no Sistema.
+| **Ações da Recepção** | **Ações do Sistema** |
 |---------------|-------------|
-| 1. Gerente infoma nome de produto já existente | |
-| | 2. Sistema valida dados e identifica que produto já existe no banco de dados. |
-| | 3. Sistema exibe na tela a mensagem de que aquele produto já foi cadastrado. Exibe o botão: "Atualizar produto"|
-| 4. Gerente clica em "Atualizar Produto" | |
-| 5. O sistema redireciona para a página de edição do produto | |
-| 6. Gerente preenche os campos e clica em "Confirmar mudanças" | |
-| | 7. Sistema valida e salva dados. |
+| 1. Recepcionista insere dados de um Paciente já existente no Sistema. | |
+| | 2. Sistema valida dados e identifica que o Paciente já existe no banco de dados. |
+| | 3. Sistema exibe na tela a mensagem de que aquele Paciente já foi cadastrado."|
+| 4. Recepcionista informa ao Paciente que já possuí um cadastro, e apenas pede para aguardar a chamada. | |
+| 5. Recepcionista encerra o processo de 'Cadastro', clicando em "Cancelar" no Sistema. | |
+| | 6. Sistema não salva nenhum dados dos recém-inseridos, cancela o processo atual, e aguarda a próxima tarefa.
 ---
 
 # Fluxo Alternativo2 - Inserção de categoria não cadastrada
