@@ -29,8 +29,3 @@
 
 #### Resumo: Antes de realizar qualquer ação ou inserir dados no sistema, o Usuário deve realizar o login informando suas credenciais de acesso. O sistema verifica as informações fornecidas e identifica o nível de acesso do usuário. De acordo com esse nível, o sistema libera apenas as funcionalidades permitidas para aquele tipo de usuário.
 
-## Caso de Uso: Finalizar Sistema (UC6)
-
-### Ator: Administrador do Sistema.
-
-#### Resumo: Ao final do período de funcionamento, o Administrador do Sistema realiza o processo de encerramento para permitir manutenções e backups. Para isso, ele seleciona a opção “Finalizar Sistema”. O sistema solicita sua credencial de identificação para confirmar o acesso à funcionalidade de alto nível. Após o Administrador inserir corretamente sua chave de identificação, o sistema verifica as credenciais e realiza o encerramento do sistema.
