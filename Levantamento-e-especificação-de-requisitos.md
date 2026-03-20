@@ -89,12 +89,12 @@ _O sistema deve evitar perda de dados, garantindo que:_
 
 | ID | Requisito | Prioridade | 
 |----------|----------|----------|
-| RF01   | O sistema deve permitir que o paciente scaneie o QR Code da unidade para identificações automáticas. | Valor 3  | 
-| RF02   | O sistema deve permitir a geração de senha (normal ou preferencial).   | Valor C  |
-| RF03   | O sistema deve exibir a chamada de senhas no painel da unidade.   | Valor C  |
-| RF04   | O sistema deve exibir a posição do paciente na fila.   | Valor C  |
-| RF05   | O sistema deve informar o tempo estimado de espera.   | Valor C  |
-| RF06   | O sistema deve notificar o paciente quando o atendimento estiver próximo.   | Valor C  |
+| RF01   | O sistema deve permitir que o paciente scaneie o QR Code da unidade para identificações automáticas. | Alta  | 
+| RF02   | O sistema deve permitir a geração de senha (normal ou preferencial).   | Médio  |
+| RF03   | O sistema deve exibir a chamada de senhas no painel da unidade.   | Baixo  |
+| RF04   | O sistema deve exibir a posição do paciente na fila.   | Médio  |
+| RF05   | O sistema deve informar o tempo estimado de espera.   | Baixo  |
+| RF06   | O sistema deve notificar o paciente quando o atendimento estiver próximo.   | Baixo  |
 | RF07   | O sistema deve permitir que a recepcionista cadastre os dados do paciente.   | Valor C  |
 | RF08   | O sistema deve permitir que o enfermeiro registre a triagem e classifique o risco. | Valor C  |
 | RF09   | O sistema deve organizar a fila com base na prioridade (urgência e preferencial).   | Valor C  |
