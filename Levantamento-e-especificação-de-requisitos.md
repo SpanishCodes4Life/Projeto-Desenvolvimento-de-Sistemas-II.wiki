@@ -112,3 +112,18 @@ _O sistema deve evitar perda de dados, garantindo que:_
 | RNF06   | O sistema deve evitar perda de dados dos pacientes  | Alta |
 | RNF07   | O sistema deve proteger os dados do paciente.    | Alta  |
 | RNF08   | O sistema deve exigir login de acesso para os funcionários.   | Médio  |
+
+# Regras de Negócio
+
+| ID | Regra | Mutabilidade | Fonte |
+|----------|----------|----------|----------|
+| 1   | O paciente deve fazer login no aplicativo usando e-mail e senha antes de acessar os serviços.   | Baixa. Padrão de segurança. | Definição do sistema.   |
+| 2  | O paciente pode gerar uma senha digital remotamente pelo aplicativo quando chegar à unidade.   | Média. Pode variar por unidade.   | Política da unidade  |
+| 3  | O paciente deve escolher o tipo de atendimento (normal ou preferencial) ao gerar a senha.   | Baixa. Regra padrão.   | Definição do sistema  |
+| 4 | Pacientes preferenciais (idosos, gestantes, deficientes) terão prioridade automaticamente na fila.   | Baixa. Definida por lei. | Legislação brasileira. |
+| 5  | O sistema deve exibir a posição do paciente na fila em tempo real no aplicativo.   | Média. Depende da tecnologia.   | Requisito do sistema.   |
+| 6  | O aplicativo deve enviar notificações quando o paciente estiver próximo de ser atendido.  | Média. Pode variar.   | Definição do sistema   |
+| 7  | O paciente pode acompanhar o tempo estimado de espera pelo aplicativo.   | Média. Pode variar conforme cálculo.   | Requisito do sistema   |
+| 8  | O atendimento seguirá a classificação de urgência definida na triagem presencial.   | Baixa. Protocolo médico.   | Protocolo de triagem   |
+| 9  | O sistema deve permitir cancelamento da senha pelo paciente antes do atendimento.   | Alta. Pode variar.   | Política da unidade   |
+| 10  | Em caso de falha de conexão, o sistema deve manter os dados e sincronizar posteriormente.   | Média. Técnica.   | Requisito técnico   |
