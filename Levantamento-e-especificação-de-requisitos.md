@@ -99,3 +99,16 @@ _O sistema deve evitar perda de dados, garantindo que:_
 | RF08   | O sistema deve permitir que o enfermeiro registre a triagem e classifique o risco. | Valor C  |
 | RF09   | O sistema deve organizar a fila com base na prioridade (urgência e preferencial).   | Valor C  |
 | RF10   | O sistema deve permitir que o médico registre a consulta, receitas e encaminhamentos.   | Valor C  | 
+
+## Requisitos Não Funcionais
+
+| ID | Requisito | Prioridade | 
+|----------|----------|----------|
+| RNF01   | O sistema deve possuir interface simples e intuitiva  | Valor 3  | 
+| RNF02   | O sistema deve emitir alertas sonoros e visuais. | Valor C  |
+| RNF03   | O sistema deve gerar senha em poucos segundos ( ex: 1 segundo)  | Valor C  |
+| RNF04   | O sistema deve atualizar a fila em tempo real.    | Valor C  |
+| RNF05   | O sistema deve continuar operando mesmo em caso de falhas    | Alta  |
+| RNF06   | O sistema deve evitar perda de dados dos pacientes  | Alta |
+| RNF07   | O sistema deve proteger os dados do paciente.    | Alta  |
+| RNF08   | O sistema deve exigir login de acesso para os funcionários.   | Médio  |
