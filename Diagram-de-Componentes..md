@@ -1,4 +1,7 @@
 <img width="861" height="1111" alt="Diagrama Componente drawio" src="https://github.com/user-attachments/assets/fc0f34cc-49fd-4cd2-a760-abb5b845bc14" />
+
+## Visão Geral
+
 * O diagrama de componentes apresenta uma visão de alto nível de um sistema de gerenciamento de atendimento voltado para ambientes de saúde, como hospitais, postos e UPAs. O componente central do sistema é o Gerenciador de Atendimento, responsável por coordenar a comunicação entre os demais componentes, concentrando as principais regras de negócio e o fluxo de atendimento dos pacientes. Essa centralização facilita o controle das operações e reduz o acoplamento entre os módulos.
 
 * O componente App do Paciente está conectado ao Gerenciador de Atendimento porque é através dele que o paciente realiza ações como acessar a fila, escanear QR Code e consultar informações do atendimento. O Sistema da Recepção também se conecta ao gerenciador para permitir que recepcionistas realizem cadastros, organizem filas e acompanhem os atendimentos. Essas conexões existem porque o gerenciador precisa receber e processar todas as solicitações vindas das interfaces utilizadas pelos usuários do sistema.
