@@ -1,13 +1,14 @@
 ## Diagrama de Sequencia 
-### Feito por Giulianna Copa
-<img width="651" height="712" alt="DiagramaDeSequencia" src="https://github.com/user-attachments/assets/9bd2abf8-8c6f-4974-9d09-8581667af8ac" />
+### Feito por Giulianna Copa & Joel Adair Q.
+<img width="661" height="612" alt="DiagramaGRASP drawio" src="https://github.com/user-attachments/assets/d6635a2a-55b4-40e7-a88c-217f01aed408" />
+
 
 # **Descrição**
 
-* No meu diagrama, eu apliquei o padrão Controller (GRASP) no “Sistema do Hospital”, porque ele é o responsável por receber as requisições que vêm do “Aplicativo do SUS” e controlar o fluxo do processo. Dessa forma, eu evitei colocar regras de negócio dentro da interface, deixando o aplicativo apenas como meio de interação com o usuário, enquanto o sistema centraliza a lógica principal.
+* No diagrama de sequência desenvolvido, foi aplicado o padrão GRASP Controller por meio do componente SUS+Controller, responsável por centralizar o fluxo principal do caso de uso de entrada do paciente na fila de atendimento. O controller recebe as ações realizadas na ViewApp, processa as solicitações e coordena a comunicação com os demais objetos do sistema. Dessa forma, a interface não possui regras de negócio, mantendo apenas a responsabilidade de interação com o usuário.
 
-* Também utilizei o padrão Information Expert, pois atribuí as responsabilidades para quem realmente possui as informações necessárias. Por exemplo, o “Sistema do Hospital” consulta o “Banco de Dados” para identificar o posto, inserir o paciente na fila e calcular o tempo de espera, já que o banco é quem armazena esses dados. Isso ajuda a manter a lógica organizada e evita espalhar responsabilidades de forma incorreta.
+* O padrão Low Coupling (baixo acoplamento) também foi aplicado no diagrama, pois cada objeto possui responsabilidades específicas e se comunica apenas com os elementos necessários. O paciente interage exclusivamente com a ViewApp, enquanto a view se comunica apenas com o controller. Já o controller realiza as operações necessárias utilizando os objetos FilaDAO e PostoDAO, evitando dependências diretas entre interface e persistência de dados. Isso facilita futuras alterações e manutenção do sistema.
 
-* Além disso, considerei o princípio de Low Coupling (baixo acoplamento), porque cada parte do sistema se comunica apenas com o necessário. O paciente interage somente com o aplicativo, o aplicativo conversa com o sistema do hospital, e o sistema acessa o banco de dados. Isso reduz dependências diretas entre os componentes, facilitando manutenção e possíveis mudanças futuras.
+* Além disso, o diagrama demonstra o uso do princípio de High Cohesion (alta coesão), já que cada componente executa funções relacionadas ao seu propósito. A ViewApp é responsável pela interface gráfica e captura das ações do usuário, o SUS+Controller gerencia a lógica do fluxo de atendimento, o PostoDAO realiza a identificação do posto por meio do QR Code e o FilaDAO manipula as informações da fila, como inserção do paciente, posição e cálculo do tempo de espera. Essa separação torna o sistema mais organizado e compreensível.
 
-* Por fim, apliquei High Cohesion (alta coesão) ao separar bem as responsabilidades de cada elemento. O aplicativo cuida da interface e da leitura do QR Code, o sistema do hospital gerencia as regras de negócio, e o banco de dados é responsável pelo armazenamento. Com isso, o sistema fica mais organizado, fácil de entender e mais simples de evoluir ou testar.
+* Por fim, o meu diagrama representa de forma clara um único caso de uso crítico do sistema: a entrada do paciente na fila através do QR Code. O fluxo mostra desde a interação inicial do paciente até a atualização da tela com as informações da fila. Essa modelagem segue boas práticas de orientação a objetos e GRASP, pois distribui corretamente as responsabilidades entre view, controller e objetos de acesso a dados, tornando o sistema mais modular, reutilizável e escalável.
