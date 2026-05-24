@@ -1,8 +1,7 @@
 ## Diagrama de Sequencia 
 ### Feito por Giulianna Copa & Joel Adair Q.
-<img width="661" height="612" alt="GRASP-sus drawio" src="https://github.com/user-attachments/assets/12838daa-bf98-45ad-a490-adb0259a8e3a" />
 
-
+<img width="661" height="612" alt="GRASP-sus2 drawio" src="https://github.com/user-attachments/assets/d16265d4-9f8c-49d2-bd33-73e7a781d8b8" />
 
 # **Descrição**
 
